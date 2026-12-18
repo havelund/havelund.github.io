@@ -1,6 +1,6 @@
 const config = {
  title: 'Klaus Havelund',
- tagline: 'Helping JPL engineers check software behavior and find problems earlier',
+ tagline: 'Formal methods, runtime verification, and reliable software',
  url: 'https://havelund.com', baseUrl: '/', trailingSlash: true,
  favicon: 'favicon.ico', onBrokenLinks: 'throw',
  markdown: {format: 'md', hooks: {onBrokenMarkdownLinks: 'throw'}},

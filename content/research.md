@@ -4,9 +4,7 @@ title: Research
 
 # Research
 
-My research develops ways to check whether software behaves as intended. For engineering teams, this means turning requirements into automated checks, finding unexpected execution paths, and making assumptions explicit before they become failures.
-
-For a practical starting point, see [how I can help](/) or [tools for your task](/software).
+Formal methods for understanding, monitoring, and verifying software systems.
 
 ## Research areas
 

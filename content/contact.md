@@ -2,10 +2,6 @@
 title: Contact
 ---
 
-## Let’s discuss your engineering problem
-
-If you are working on flight software, test analysis, or task planning at JPL, tell me what behavior you need to check. A short description of the problem and the relevant requirement is a useful starting point. We can discuss whether a log check, a software model, or a constraint-based plan would help.
-
 ## How to Reach Me
 
 Klaus Havelund  
