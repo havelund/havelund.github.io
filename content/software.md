@@ -4,7 +4,16 @@ title: Software
 
 # Software
 
-Tools for runtime verification, model checking, and reasoning about software.
+Tools for checking event logs, exploring software behavior, and planning tasks under constraints. Many support runtime verification: automatically checking recorded or running system behavior against requirements.
+
+**Where to start**
+
+- **Check whether a test log meets your requirements:** [PyContract](#tool-pycontract) lets you write checks in Python; [LogScope](#tool-logscope-python) checks execution logs against specifications.
+- **Check event order and deadlines:** [DejaVuMT](#tool-dejavumt) supports checks involving events, data, and time.
+- **Check a task plan’s dependencies and resource limits:** [TaskSAT](#tool-tasksat) models, schedules, and verifies task networks.
+- **Explore alternative software executions:** [Java PathFinder](/java-pathfinder) is my early work on systematically checking Java program behavior.
+
+[Contact me](/contact) to discuss which approach fits your problem and what would be needed to try it with your data. These are research tools; suitability and integration effort depend on your system.
 
 ## Projects · newest first
 
