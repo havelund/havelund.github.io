@@ -5,7 +5,7 @@ description: Formal methods, runtime verification, and reliable software.
 
 # Klaus Havelund
 
-[![NASA Jet Propulsion Laboratory](/img/jpl-mark.svg)](https://www.jpl.nasa.gov/)
+[![NASA Jet Propulsion Laboratory](/img/jpl-mark.svg)](https://www.jpl.nasa.gov/) [![Aalborg University](/img/aau-mark.png)](https://www.aau.dk/)
 
 ![Klaus Havelund](/havelund.jpg)
 

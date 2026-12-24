@@ -214,13 +214,16 @@ body{font-size:16px;line-height:1.8}.site-shell{max-width:1320px;padding:0 50px}
 
 /* Affiliation mark in the biography frame's upper-right corner. */
 .home-about{position:relative}
-.home-page .home-about h1{padding-right:94px}
+.home-page .home-about h1{padding-right:140px}
 .home-about>p:has(img[alt="NASA Jet Propulsion Laboratory"]){
- position:absolute;top:40px;right:38px;margin:0;
+ position:absolute;top:40px;right:38px;margin:0;display:flex;align-items:center;gap:14px;
 }
 .home-about>p:has(img[alt="NASA Jet Propulsion Laboratory"]) a{display:block}
 .home-about img[alt="NASA Jet Propulsion Laboratory"]{
  width:70px;max-width:70px;height:auto;margin:0;border-radius:0;
+}
+.home-about img[alt="Aalborg University"]{
+ width:30px;max-width:30px;height:auto;margin:0;padding:2px;background:#fff;border-radius:4px;
 }
 @media(max-width:720px){
  .home-about>p:has(img[alt="NASA Jet Propulsion Laboratory"]){top:30px;right:24px}
